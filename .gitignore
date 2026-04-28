@@ -1,0 +1,45 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Generated experiment outputs
+results/**
+!results/
+!results/validation/
+!results/validation/*.md
+
+# Model checkpoints and binary training artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Generated figures and tabular outputs outside tracked validation reports
+*.png
+*.pdf

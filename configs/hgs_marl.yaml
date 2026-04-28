@@ -1,0 +1,18 @@
+training:
+  total_episodes: 5
+  rollout_steps: 32
+  update_epochs: 2
+  minibatch_size: 32
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_coef: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 0.5
+  actor_lr: 0.0003
+  critic_lr: 0.001
+  hidden_dim: 64
+  graph_layers: 1
+  seed: 0
+  device: cpu
+  metrics_path: results/hgs_marl/train_metrics.csv

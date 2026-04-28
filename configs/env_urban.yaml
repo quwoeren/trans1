@@ -1,0 +1,38 @@
+map:
+  height: 40
+  width: 40
+  seed: 7
+
+obstacles:
+  count: 12
+  size_range: [3, 7]
+
+no_fly_zones:
+  count: 3
+  size_range: [4, 8]
+
+priority:
+  normal_weight: 1.0
+  zones:
+    - name: high
+      weight: 2.0
+      count: 3
+      size_range: [4, 8]
+    - name: critical
+      weight: 3.0
+      count: 1
+      size_range: [3, 5]
+
+entities:
+  num_uavs: 4
+  num_targets: 3
+
+safety:
+  safety_shield_enabled: true
+  report_collision_count: true
+  report_no_fly_violation_count: true
+  report_near_miss_count: true
+  report_mission_success: true
+
+generation:
+  max_placement_attempts: 1000

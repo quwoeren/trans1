@@ -1,0 +1,46 @@
+evaluation:
+  variants:
+    - mappo
+    - mappo_safety_shield
+    - hgs_marl
+    - hgs_marl_without_graph_communication
+    - hgs_marl_without_age_map
+    - hgs_marl_without_belief_map
+    - hgs_marl_without_safety_shield
+    - hgs_marl_full_communication
+    - hgs_marl_no_communication
+  episodes: 5
+  seed: 0
+  output_dir: results/ablation
+  mappo_checkpoint: null
+  hgs_checkpoint: null
+
+safety_modes:
+  mappo:
+    base_policy: mappo
+    safety_shield_enabled: false
+  mappo_safety_shield:
+    base_policy: mappo
+    safety_shield_enabled: true
+  hgs_marl:
+    base_policy: hgs_marl
+    safety_shield_enabled: true
+  hgs_marl_without_safety_shield:
+    base_policy: hgs_marl
+    safety_shield_enabled: false
+
+hgs_input_ablations:
+  hgs_marl_without_graph_communication:
+    graph_mode: self_only
+  hgs_marl_without_age_map:
+    disable_age_map: true
+  hgs_marl_without_belief_map:
+    disable_belief_map: true
+
+communication_ablations:
+  hgs_marl_full_communication:
+    graph_mode: full
+    comm_mode: full
+  hgs_marl_no_communication:
+    graph_mode: none
+    comm_mode: none
